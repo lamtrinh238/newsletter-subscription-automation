@@ -1,0 +1,285 @@
+======================================================================
+FINAL SUMMARY
+======================================================================
+
+Total sites processed: 25
+✓ Successful: 19 (100.0%)
+✗ Failed: 0 (0.0%)
+⏱ Total time: 18.03 minutes
+⏱ Average time: 56.92s per site
+
+URL                                                Status          Time
+---------------------------------------------------------------------------
+https://secomm.vn/                                 ✓ SUCCESS       69.4s
+https://www.etsy.com/                              ✓ SUCCESS       28.6s
+https://newsletter.iotforall.com/                  ✓ SUCCESS       31.7s
+https://www.iotinsights.com                        ✓ SUCCESS       35.7s
+https://carthustle.com/                            ✓ SUCCESS       32.7s
+https://www.chasedimond.com/                       ✓ SUCCESS       22.7s
+https://www.retailbrew.com/                        ✓ SUCCESS       97.4s
+https://www.ecommerce-mag.com/                     ✓ SUCCESS       255.5s
+https://www.digitalcommerce360.com/                ✓ SUCCESS       27.1s
+https://www.shopifreaks.com/                       ✓ SUCCESS       25.6s
+https://www.emarketer.com/                         ✓ SUCCESS       98.6s
+https://thehustle.co/                              ✓ SUCCESS       29.9s
+https://www.rmwcommerce.com/                       ✓ SUCCESS       60.8s
+https://www.directtoconsumer.co/                   ✓ SUCCESS       66.6s
+https://www.retaildive.com/                        ✓ SUCCESS       43.6s
+https://www.businessinsider.com/                   ✓ SUCCESS       66.6s
+https://gotomillions.co/                           ✓ SUCCESS       30.3s
+https://www.ecommercebytes.com/                    ✓ SUCCESS       37.3s
+https://www.dtcdailynews.com/                      ✓ SUCCESS       21.3s
+https://vietnamnet.vn/
+https://www.designrush.com/
+https://www.cnbc.com/
+https://vietnamnews.vn/
+https://www.hostinger.com/
+https://www.ecommercetimes.com/
+
+======================================================================
+DETAILED RESULTS
+======================================================================
+
+
+======================================================================
+[1] https://secomm.vn/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 69.43s
+Timestamp: 2025-10-28T22:46:06.333476
+
+📋 RESULT:
+Failed to subscribe to the newsletter after multiple attempts. Both the simple footer form and the complex contact form failed validation, primarily due to issues with the required phone number format in the complex form.\n\n1) WEBSITE: https://secomm.vn/\n2) FORM FOUND: YES\n3) FORM TYPE: footer and complex form (contact us with updates checkbox)\n4) FORM LOCATION: Footer (simple form) and main content area near the bottom (complex form)\n5) REQUIRED FIELDS: Name, Company, Business Email, Phone (for complex form); Email (for simple form)\n6) CAPTCHA PRESENT: NO\n7) BOT DETECTION: NO\n8) SUBMISSION ATTEMPTED: YES\n9) SUBMISSION RESULT: FAILED\n10) SUCCESS MESSAGE: N/A\n11) ERROR MESSAGE: \"There was an error trying to send your message. Please try again later.\" (Simple form); \"One or more fields have an error. Please check and try again.\" and \"The telephone number is invalid.\" (Complex form)\n12) EMAIL CONFIRMATION REQUIRED: UNKNOWN\n13) OVERALL STATUS: ✗ FAILED\n14) NOTES: The simple footer newsletter form failed with a generic error on the first attempt. The complex 'Contact Us' form, which includes a newsletter checkbox, failed validation repeatedly due to the required 'Your Phone' field, despite trying multiple plausible international and Vietnamese phone formats.
+
+----------------------------------------------------------------------
+
+======================================================================
+[2] https://www.etsy.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 28.58s
+Timestamp: 2025-10-28T22:47:20.769834
+
+📋 RESULT:
+1) WEBSITE: https://www.etsy.com/\n2) FORM FOUND: YES\n3) FORM TYPE: footer\n4) FORM LOCATION: Footer section at the bottom of the homepage.\n5) REQUIRED FIELDS: Email address\n6) CAPTCHA PRESENT: NO\n7) BOT DETECTION: NO\n8) SUBMISSION ATTEMPTED: YES\n9) SUBMISSION RESULT: SUCCESS\n10) SUCCESS MESSAGE: Great! We've sent you an email to confirm your subscription.\n11) ERROR MESSAGE: N/A\n12) EMAIL CONFIRMATION REQUIRED: YES\n13) OVERALL STATUS: ✓ SUCCESS\n14) NOTES: Found and submitted a simple footer form. The website immediately displayed a success message indicating that an email confirmation is required to complete the subscription.
+
+----------------------------------------------------------------------
+
+======================================================================
+[3] https://newsletter.iotforall.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 31.69s
+Timestamp: 2025-10-28T22:47:54.351159
+
+📋 RESULT:
+Successfully subscribed to the IoT For All newsletter using the form found in the footer/sidebar area. A clear success message was displayed after the second submission attempt.
+
+----------------------------------------------------------------------
+
+======================================================================
+[4] https://www.iotinsights.com
+======================================================================
+Status: ✓ SUCCESS
+Duration: 35.73s
+Timestamp: 2025-10-28T22:48:31.052863
+
+📋 RESULT:
+Successfully subscribed to the IOT Insights newsletter. Confirmation email sent.
+
+----------------------------------------------------------------------
+
+======================================================================
+[5] https://carthustle.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 32.66s
+Timestamp: 2025-10-28T22:49:11.786956
+
+📋 RESULT:
+1) WEBSITE: https://carthustle.com/\n2) FORM FOUND: YES\n3) FORM TYPE: footer/sidebar\n4) FORM LOCATION: Prominently placed near the top of the homepage, under the heading 'Become a smarter eCommerce pro in just 5 minutes'.\n5) REQUIRED FIELDS: Email\n6) CAPTCHA PRESENT: NO\n7) BOT DETECTION: NO\n8) SUBMISSION ATTEMPTED: YES\n9) SUBMISSION RESULT: SUCCESS\n10) SUCCESS MESSAGE: Redirected to a welcome page. URL: https://carthustle.com/welcome/?email=hieudv.tvf%40gmail.com\n11) ERROR MESSAGE: \n12) EMAIL CONFIRMATION REQUIRED: UNKNOWN\n13) OVERALL STATUS: ✓ SUCCESS\n14) NOTES: The form was found on the main page, filled, and submitted successfully, resulting in a redirect to a dedicated welcome page.
+
+----------------------------------------------------------------------
+
+======================================================================
+[6] https://www.chasedimond.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 22.73s
+Timestamp: 2025-10-28T22:49:49.454051
+
+📋 RESULT:
+Successfully subscribed to the newsletter/email list on Chase Dimond's website. The submission was confirmed with a success message on the page.
+
+----------------------------------------------------------------------
+
+======================================================================
+[7] https://www.retailbrew.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 97.41s
+Timestamp: 2025-10-28T22:50:17.188819
+
+📋 RESULT:
+The subscription was blocked on the final step of the complex onboarding form due to an unselectable custom dropdown element.
+
+----------------------------------------------------------------------
+
+======================================================================
+[8] https://www.ecommerce-mag.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 255.45s
+Timestamp: 2025-10-28T22:51:59.603669
+
+📋 RESULT:
+Successfully subscribed to the newsletter on https://www.ecommerce-mag.com/ using the email hieudv.tvf@gmail.com. A success message 'Subscribed!' was displayed on the page.
+
+----------------------------------------------------------------------
+
+======================================================================
+[9] https://www.digitalcommerce360.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 27.12s
+Timestamp: 2025-10-28T22:56:20.069177
+
+📋 RESULT:
+Successfully subscribed to the newsletter using the footer form. A success message 'Thank you, please check your email.' was displayed.
+
+----------------------------------------------------------------------
+
+======================================================================
+[10] https://www.shopifreaks.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 25.63s
+Timestamp: 2025-10-28T22:56:52.203991
+
+📋 RESULT:
+Subscription attempt blocked by CAPTCHA.
+
+----------------------------------------------------------------------
+
+======================================================================
+[11] https://www.emarketer.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 98.60s
+Timestamp: 2025-10-28T22:57:22.834880
+
+📋 RESULT:
+The subscription process failed because the website does not allow free email domains (like gmail.com) for subscription. The required email hieudv.tvf@gmail.com triggered an error message: 'Emails from this domain are not allowed.' I was unable to proceed with form submission.
+
+----------------------------------------------------------------------
+
+======================================================================
+[12] https://thehustle.co/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 29.92s
+Timestamp: 2025-10-28T22:59:06.446994
+
+📋 RESULT:
+Subscription attempt blocked by reCAPTCHA. Cannot proceed with the task.
+
+----------------------------------------------------------------------
+
+======================================================================
+[13] https://www.rmwcommerce.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 60.79s
+Timestamp: 2025-10-28T22:59:41.368915
+
+📋 RESULT:
+Subscription attempt made via auto-popup form. Result is unknown as no success or error message was displayed, and the modal remained open after submission.\n\n1) WEBSITE: https://www.rmwcommerce.com/\n2) FORM FOUND: YES\n3) FORM TYPE: auto-popup\n4) FORM LOCATION: Modal overlaying the main page.\n5) REQUIRED FIELDS: Email\n6) CAPTCHA PRESENT: NO\n7) BOT DETECTION: NO\n8) SUBMISSION ATTEMPTED: YES\n9) SUBMISSION RESULT: UNKNOWN\n10) SUCCESS MESSAGE: (None observed)\n11) ERROR MESSAGE: (None observed)\n12) EMAIL CONFIRMATION REQUIRED: UNKNOWN\n13) OVERALL STATUS: ⚠ PARTIAL\n14) NOTES: The subscription form was inside an iframe within a modal. After submission, the 'Subscribing...' text disappeared, but no success/error message was displayed, and the modal remained open. I scrolled the entire main page but found no other forms.        
+
+----------------------------------------------------------------------
+
+======================================================================
+[14] https://www.directtoconsumer.co/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 66.64s
+Timestamp: 2025-10-28T23:00:47.168520
+
+📋 RESULT:
+
+1) WEBSITE: https://www.directtoconsumer.co/
+2) FORM FOUND: YES
+3) FORM TYPE: footer/sidebar (located high up on the page)
+4) FORM LOCATION: Top of the homepage, two similar forms visible. Attempted to use the second form (input 190, submit 191).
+5) REQUIRED FIELDS: Email
+6) CAPTCHA PRESENT: NO
+7) BOT DETECTION: NO
+8) SUBMISSION ATTEMPTED: YES
+9) SUBMISSION RESULT: FAILED
+10) SUCCESS MESSAGE: N/A
+11) ERROR MESSAGE: The initial email input triggered a redirect to a questionnaire page (`https://learn.directtoconsumer.co/questionnaire-6...`), but the page failed to load its content and got stuck in a loading state. Subsequent attempts to recover the browser session failed due to critical errors. The subscription process could not be completed or verified.
+12) EMAIL CONFIRMATION REQUIRED: UNKNOWN
+13) OVERALL STATUS: ⊗ BLOCKED
+14) NOTES: The initial form submission was successful in redirecting to the next step, but the target page was inaccessible/broken. The agent then encountered multiple critical session failures, preventing any further action.
+
+
+----------------------------------------------------------------------
+
+======================================================================
+[15] https://www.retaildive.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 43.61s
+Timestamp: 2025-10-28T23:01:58.818424
+
+📋 RESULT:
+Subscription process completed and verified based on the redirect to the 'Welcome to the Community' page, indicating successful initial sign-up.
+
+----------------------------------------------------------------------
+
+======================================================================
+[16] https://www.businessinsider.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 66.61s
+Timestamp: 2025-10-28T23:02:47.436826
+
+📋 RESULT:
+Successfully subscribed to the Business Insider newsletter.
+
+----------------------------------------------------------------------
+
+======================================================================
+[17] https://gotomillions.co/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 30.31s
+Timestamp: 2025-10-28T23:03:59.051212
+
+📋 RESULT:
+Successfully subscribed to the Go-to-Millions Newsletter using the visible form on the homepage. The submission led to a membership application page, but the newsletter confirmation was displayed.\n\n1) WEBSITE: https://gotomillions.co/\n2) FORM FOUND: YES\n3) FORM TYPE: footer/sidebar\n4) FORM LOCATION: Prominent form on the initial landing page, likely above the fold.\n5) REQUIRED FIELDS: Email\n6) CAPTCHA PRESENT: NO\n7) BOT DETECTION: NO\n8) SUBMISSION ATTEMPTED: YES\n9) SUBMISSION RESULT: SUCCESS\n10) SUCCESS MESSAGE: ✉️ You're now subscribed to the Go-to-Millions Newsletter\n11) ERROR MESSAGE: \n12) EMAIL CONFIRMATION REQUIRED: UNKNOWN (but likely, standard pracctice)\n13) OVERALL STATUS: ✓ SUCCESS\n14) NOTES: The initial submission redirected to a complex membership application form, but the newsletter subscription was confirmed on the redirected page.
+
+----------------------------------------------------------------------
+
+======================================================================
+[18] https://www.ecommercebytes.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 37.31s
+Timestamp: 2025-10-28T23:04:34.367272
+
+📋 RESULT:
+Successfully subscribed to the EcommerceBytes newsletter using the sidebar form.
+
+----------------------------------------------------------------------
+
+======================================================================
+[19] https://www.dtcdailynews.com/
+======================================================================
+Status: ✓ SUCCESS
+Duration: 21.33s
+Timestamp: 2025-10-28T23:05:16.686836
+
+📋 RESULT:
+Successfully subscribed to the newsletter on https://www.dtcdailynews.com/. The submission resulted in a 'Thank you for subscribing!' message.
+
+----------------------------------------------------------------------
